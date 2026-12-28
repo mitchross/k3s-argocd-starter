@@ -5,6 +5,15 @@
   ],
   automerge: false,
   timezone: 'America/Detroit',
+  // Security fixes: own PR, [SECURITY] title, `security` label, skip the schedule.
+  vulnerabilityAlerts: {
+    addLabels: ['security'],
+  },
+  osvVulnerabilityAlerts: true,
+  dependencyDashboard: {
+    enabled: true,
+    osvVulnerabilitySummary: 'unresolved',
+  },
   prHourlyLimit: 3,
   enabledManagers: [
     'helm-values',
